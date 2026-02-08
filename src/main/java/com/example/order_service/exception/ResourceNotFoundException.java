@@ -1,5 +1,7 @@
 package com.example.order_service.exception;
 
-public class ResourceNotFoundException {
-
+public class ResourceNotFoundException extends RuntimeException {
+    public ResourceNotFoundException(String message) {
+        super(message);
+    }
 }

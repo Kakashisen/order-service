@@ -1,5 +1,7 @@
 package com.example.order_service.repository;
 
-public interface UserRepository {
+import com.example.order_service.entity.User;
+import org.springframework.data.jpa.repository.JpaRepository;
 
+public interface UserRepository extends JpaRepository<User, Long> {
 }
